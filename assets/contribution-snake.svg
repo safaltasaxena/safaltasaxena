@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="136" viewBox="0 0 900 136" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution animation setup pending</title>
+  <desc id="desc">The contribution animation is generated after the profile activity workflow runs for the first time.</desc>
+  <rect width="900" height="136" rx="16" fill="#f6f7fb" stroke="#d9deeb"/>
+  <g fill="#d8ddeb">
+    <rect x="28" y="28" width="12" height="12" rx="3"/><rect x="48" y="28" width="12" height="12" rx="3"/><rect x="68" y="28" width="12" height="12" rx="3"/><rect x="88" y="28" width="12" height="12" rx="3"/><rect x="108" y="28" width="12" height="12" rx="3"/><rect x="128" y="28" width="12" height="12" rx="3"/><rect x="148" y="28" width="12" height="12" rx="3"/>
+    <rect x="28" y="48" width="12" height="12" rx="3"/><rect x="48" y="48" width="12" height="12" rx="3"/><rect x="68" y="48" width="12" height="12" rx="3"/><rect x="88" y="48" width="12" height="12" rx="3"/><rect x="108" y="48" width="12" height="12" rx="3"/><rect x="128" y="48" width="12" height="12" rx="3"/><rect x="148" y="48" width="12" height="12" rx="3"/>
+    <rect x="28" y="68" width="12" height="12" rx="3"/><rect x="48" y="68" width="12" height="12" rx="3"/><rect x="68" y="68" width="12" height="12" rx="3"/><rect x="88" y="68" width="12" height="12" rx="3"/><rect x="108" y="68" width="12" height="12" rx="3"/><rect x="128" y="68" width="12" height="12" rx="3"/><rect x="148" y="68" width="12" height="12" rx="3"/>
+    <rect x="28" y="88" width="12" height="12" rx="3"/><rect x="48" y="88" width="12" height="12" rx="3"/><rect x="68" y="88" width="12" height="12" rx="3"/><rect x="88" y="88" width="12" height="12" rx="3"/><rect x="108" y="88" width="12" height="12" rx="3"/><rect x="128" y="88" width="12" height="12" rx="3"/><rect x="148" y="88" width="12" height="12" rx="3"/>
+    <rect x="28" y="108" width="12" height="12" rx="3"/><rect x="48" y="108" width="12" height="12" rx="3"/><rect x="68" y="108" width="12" height="12" rx="3"/><rect x="88" y="108" width="12" height="12" rx="3"/><rect x="108" y="108" width="12" height="12" rx="3"/><rect x="128" y="108" width="12" height="12" rx="3"/><rect x="148" y="108" width="12" height="12" rx="3"/>
+  </g>
+  <text x="190" y="63" fill="#202945" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16">Contribution animation is ready to generate</text>
+  <text x="190" y="90" fill="#69738e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Run “Profile activity” from Actions → workflow_dispatch to replace this placeholder.</text>
+</svg>

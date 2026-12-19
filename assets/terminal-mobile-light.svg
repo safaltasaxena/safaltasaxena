@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-labelledby="title desc">
+  <title id="title">Safalta Saxena terminal profile</title>
+  <desc id="desc">Mobile terminal showing Safalta Saxena's identity, engineering focus, and core technologies.</desc>
+  <defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfbff"/><stop offset="1" stop-color="#f1f2fb"/></linearGradient></defs>
+  <rect x="1" y="1" width="598" height="278" rx="18" fill="url(#panel)" stroke="#d7dced"/>
+  <path d="M1 43h598" stroke="#d7dced"/>
+  <circle cx="25" cy="22" r="5" fill="#e85267"/><circle cx="45" cy="22" r="5" fill="#d89c24"/><circle cx="65" cy="22" r="5" fill="#2caa79"/>
+  <text x="300" y="27" fill="#68708a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" text-anchor="middle">safalta@portfolio ~ zsh</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <text x="27" y="77" fill="#087eaa">$ whoami</text><text x="27" y="101" fill="#252d46">Safalta Saxena · KIIT CSE</text>
+    <text x="27" y="137" fill="#087eaa">$ current_focus</text><text x="27" y="161" fill="#252d46">backend · applied AI · agent workflows</text>
+    <text x="27" y="197" fill="#087eaa">$ tech_stack</text><text x="27" y="221" fill="#252d46">Python · C++ · JavaScript · FastAPI · React</text>
+  </g>
+  <rect x="27" y="244" width="7" height="15" rx="1" fill="#087eaa"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+  <text x="45" y="256" fill="#596581" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">clear boundaries · measurable behavior</text>
+</svg>

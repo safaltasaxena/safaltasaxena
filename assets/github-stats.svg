@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub public activity summary for safaltasaxena</title>
+  <desc id="desc">27 public repositories, 2 stars on original public repositories, and a count of original repositories by primary language. Updated 2026-12-19.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10172a"/><stop offset="1" stop-color="#17152e"/></linearGradient>
+    <style>
+      .label { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .value { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .metric { fill: #f0f3ff; font: 700 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .caption { fill: #7783a6; font: 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }
+    </style>
+  </defs>
+  <rect width="900" height="286" rx="18" fill="url(#bg)" stroke="#343957"/>
+  <text x="32" y="36" fill="#7783a6" class="caption">PUBLIC REPOSITORY SNAPSHOT</text>
+  <text x="32" y="83" class="metric">27</text>
+  <text x="32" y="103" fill="#7783a6" class="caption">PUBLIC REPOS</text>
+  <text x="182" y="83" class="metric">2</text>
+  <text x="182" y="103" fill="#7783a6" class="caption">STARS · ORIGINAL REPOS</text>
+  <text x="333" y="83" fill="#7783a6" class="caption">PRIMARY LANGUAGE · ORIGINAL PUBLIC REPOS (REPO COUNT)</text>
+  <text x="333" y="130" fill="#aab4d1" class="label">Python</text><rect x="455" y="116" width="300" height="16" rx="8" fill="#54d8ed"/><text x="773" y="130" fill="#f0f3ff" class="value">14</text><text x="333" y="159" fill="#aab4d1" class="label">Jupyter Notebook</text><rect x="455" y="145" width="107" height="16" rx="8" fill="#8570f4"/><text x="773" y="159" fill="#f0f3ff" class="value">5</text><text x="333" y="188" fill="#aab4d1" class="label">C++</text><rect x="455" y="174" width="43" height="16" rx="8" fill="#c181f2"/><text x="773" y="188" fill="#f0f3ff" class="value">2</text><text x="333" y="217" fill="#aab4d1" class="label">C</text><rect x="455" y="203" width="21" height="16" rx="8" fill="#68c5a5"/><text x="773" y="217" fill="#f0f3ff" class="value">1</text><text x="333" y="246" fill="#aab4d1" class="label">JavaScript</text><rect x="455" y="232" width="21" height="16" rx="8" fill="#f0b765"/><text x="773" y="246" fill="#f0f3ff" class="value">1</text>
+  <text x="32" y="265" fill="#7783a6" class="caption">SOURCE: GITHUB PUBLIC REST API · UPDATED 2026-12-19</text>
+</svg>

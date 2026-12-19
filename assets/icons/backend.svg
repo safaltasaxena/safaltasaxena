@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-labelledby="title">
+  <title id="title">Backend engineering</title>
+  <rect x="1" y="1" width="26" height="26" rx="7" fill="#151a31" stroke="#6ddbb4"/>
+  <rect x="6" y="6" width="16" height="5" rx="1.5" fill="none" stroke="#a3f2d5" stroke-width="1.4"/>
+  <rect x="6" y="17" width="16" height="5" rx="1.5" fill="none" stroke="#a3f2d5" stroke-width="1.4"/>
+  <circle cx="9" cy="8.5" r="1" fill="#a3f2d5"/><circle cx="9" cy="19.5" r="1" fill="#a3f2d5"/>
+  <path d="M13 8.5h6m-6 11h6" stroke="#a3f2d5" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

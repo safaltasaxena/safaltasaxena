@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+  <title id="title">Safalta Saxena — Software Engineering × Applied AI</title>
+  <desc id="desc">A mobile-sized dark navy portfolio banner with animated signal paths and readable engineering tagline.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#17122d"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#55e6ff"/><stop offset="1" stop-color="#a984ff"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#8993c4" stroke-opacity=".07"/></pattern>
+    <clipPath id="type-a"><rect width="0" height="24"><animate attributeName="width" values="0;470;470;0" keyTimes="0;.28;.78;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-b"><rect width="0" height="24"><animate attributeName="width" values="0;470;470;0" keyTimes="0;.28;.78;1" dur="9s" begin="3s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-c"><rect width="0" height="24"><animate attributeName="width" values="0;470;470;0" keyTimes="0;.28;.78;1" dur="9s" begin="6s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+  <rect width="600" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="600" height="360" rx="24" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M28 270C170 270 186 240 302 240S410 207 572 207" stroke="#7665df" stroke-opacity=".45" stroke-dasharray="5 12">
+      <animate attributeName="stroke-dashoffset" values="0;-68" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M28 288C175 288 210 267 330 267S444 244 580 244" stroke="#52dbee" stroke-opacity=".35" stroke-dasharray="4 14">
+      <animate attributeName="stroke-dashoffset" values="0;-72" dur="6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cx="302" cy="240" r="3" fill="#8fefff"><animate attributeName="r" values="2;4;2" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="520" cy="165" r="96" fill="none" stroke="url(#accent)" stroke-opacity=".25"/>
+  <path d="M32 40h48" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="32" y="103" fill="#f3f5ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="38" font-weight="700" letter-spacing="-1.5">Safalta Saxena</text>
+  <text x="34" y="141" fill="#aeb6d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1">SOFTWARE ENGINEERING</text>
+  <text x="34" y="164" fill="#aeb6d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1">× APPLIED AI</text>
+  <g fill="#8beaff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <text x="34" y="218" clip-path="url(#type-a)">Applied AI · dependable backend systems</text>
+    <text x="34" y="218" clip-path="url(#type-b)">Agent workflows · human approval · tests</text>
+    <text x="34" y="218" clip-path="url(#type-c)">KIIT CSE · software engineering</text>
+  </g>
+  <text x="34" y="324" fill="#9ba5c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing=".7">BHUBANESWAR, INDIA · OPEN TO INTERNSHIPS</text>
+</svg>
