@@ -1,141 +1,191 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="hero-t hero-d">
-  <title id="hero-t">Safalta Saxena — AI Engineer × Backend Systems</title>
-  <desc id="hero-d">Futuristic command-center banner with an animated neural network visualization.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="ht hd">
+  <title id="ht">Safalta Saxena — AI Engineer × Backend Systems</title>
+  <desc id="hd">Cinematic neural network banner with glowing nodes and data packets flowing through connections.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080c18"/><stop offset=".5" stop-color="#0d1225"/><stop offset="1" stop-color="#120f2a"/>
+      <stop offset="0" stop-color="#050810"/><stop offset=".5" stop-color="#0a0f20"/><stop offset="1" stop-color="#0f0d24"/>
     </linearGradient>
     <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#8b5cf6"/>
     </linearGradient>
-    <linearGradient id="ac2" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="a2" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#10b981"/>
     </linearGradient>
-    <radialGradient id="gc"><stop offset="0" stop-color="#00d4ff" stop-opacity=".28"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
-    <radialGradient id="gv"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
-    <radialGradient id="ge"><stop offset="0" stop-color="#10b981" stop-opacity=".18"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#4a5178" stroke-opacity=".06"/>
+    <radialGradient id="gc"><stop offset="0" stop-color="#00d4ff" stop-opacity=".25"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gv"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".2"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ge"><stop offset="0" stop-color="#10b981" stop-opacity=".15"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3a4068" stroke-opacity=".05"/>
     </pattern>
-    <clipPath id="t1"><rect width="0" height="26"><animate attributeName="width" values="0;500;500;0" keyTimes="0;.22;.78;1" dur="10s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="t2"><rect width="0" height="26"><animate attributeName="width" values="0;500;500;0" keyTimes="0;.22;.78;1" dur="10s" begin="3.33s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="t3"><rect width="0" height="26"><animate attributeName="width" values="0;500;500;0" keyTimes="0;.22;.78;1" dur="10s" begin="6.66s" repeatCount="indefinite"/></rect></clipPath>
-    <filter id="blur"><feGaussianBlur stdDeviation="2"/></filter>
+    <filter id="b"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="b2"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="t1"><rect width="0" height="26"><animate attributeName="width" values="0;480;480;0" keyTimes="0;.2;.8;1" dur="10s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t2"><rect width="0" height="26"><animate attributeName="width" values="0;480;480;0" keyTimes="0;.2;.8;1" dur="10s" begin="3.33s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t3"><rect width="0" height="26"><animate attributeName="width" values="0;480;480;0" keyTimes="0;.2;.8;1" dur="10s" begin="6.66s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
 
   <!-- Background -->
-  <rect width="1200" height="400" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="400" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="20" fill="url(#g)"/>
 
-  <!-- Ambient glows -->
-  <ellipse cx="920" cy="200" rx="320" ry="260" fill="url(#gv)"/>
-  <ellipse cx="760" cy="300" rx="180" ry="140" fill="url(#gc)"/>
-  <ellipse cx="1100" cy="120" rx="140" ry="120" fill="url(#ge)"/>
+  <!-- Deep ambient glows -->
+  <ellipse cx="800" cy="210" rx="420" ry="300" fill="url(#gv)" opacity=".7"/>
+  <ellipse cx="600" cy="340" rx="250" ry="180" fill="url(#gc)" opacity=".5"/>
+  <ellipse cx="1050" cy="100" rx="200" ry="160" fill="url(#ge)" opacity=".4"/>
+  <ellipse cx="200" cy="200" rx="200" ry="200" fill="url(#gv)" opacity=".2"/>
 
-  <!-- Neural Network Connections — animated data flow -->
+  <!-- ═══ NEURAL NETWORK CONNECTIONS (curved paths, animated dashes) ═══ -->
   <g fill="none" stroke-linecap="round">
-    <!-- Layer 1 → 2 -->
-    <line x1="710" y1="100" x2="850" y2="72" stroke="#00d4ff" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="100" x2="850" y2="148" stroke="#00d4ff" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.4s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="180" x2="850" y2="148" stroke="#22d3ee" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.8s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="180" x2="850" y2="216" stroke="#22d3ee" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.6s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="260" x2="850" y2="216" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.2s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="260" x2="850" y2="284" stroke="#6366f1" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.6s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="340" x2="850" y2="284" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.5s" repeatCount="indefinite"/></line>
-    <line x1="710" y1="340" x2="850" y2="352" stroke="#8b5cf6" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.1s" repeatCount="indefinite"/></line>
-    <!-- Layer 2 → 3 -->
-    <line x1="850" y1="72" x2="990" y2="104" stroke="#00d4ff" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.3s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="148" x2="990" y2="104" stroke="#22d3ee" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.9s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="148" x2="990" y2="184" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.7s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="216" x2="990" y2="184" stroke="#8b5cf6" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="216" x2="990" y2="264" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.4s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="284" x2="990" y2="264" stroke="#8b5cf6" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.7s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="284" x2="990" y2="336" stroke="#10b981" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.6s" repeatCount="indefinite"/></line>
-    <line x1="850" y1="352" x2="990" y2="336" stroke="#10b981" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.2s" repeatCount="indefinite"/></line>
-    <!-- Layer 3 → 4 -->
-    <line x1="990" y1="104" x2="1120" y2="148" stroke="#00d4ff" stroke-opacity=".28" stroke-width="1.3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.8s" repeatCount="indefinite"/></line>
-    <line x1="990" y1="184" x2="1120" y2="148" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.3s" repeatCount="indefinite"/></line>
-    <line x1="990" y1="184" x2="1120" y2="224" stroke="#8b5cf6" stroke-opacity=".28" stroke-width="1.3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
-    <line x1="990" y1="264" x2="1120" y2="224" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.5s" repeatCount="indefinite"/></line>
-    <line x1="990" y1="264" x2="1120" y2="300" stroke="#10b981" stroke-opacity=".28" stroke-width="1.3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.6s" repeatCount="indefinite"/></line>
-    <line x1="990" y1="336" x2="1120" y2="300" stroke="#10b981" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.4s" repeatCount="indefinite"/></line>
+    <!-- Top sweep -->
+    <path d="M270,80 Q385,55 500,60 Q595,50 690,70" stroke="#00d4ff" stroke-opacity=".18" stroke-width="1.2" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3s" repeatCount="indefinite"/></path>
+    <path d="M690,70 Q780,45 870,55 Q960,70 1050,120" stroke="#00d4ff" stroke-opacity=".15" stroke-width="1.1" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3.5s" repeatCount="indefinite"/></path>
+    <!-- Middle sweep -->
+    <path d="M300,200 Q415,180 530,180 Q625,185 720,200" stroke="#8b5cf6" stroke-opacity=".2" stroke-width="1.3" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;-60" dur="2.8s" repeatCount="indefinite"/></path>
+    <path d="M720,200 Q810,185 900,180 Q990,210 1080,260" stroke="#8b5cf6" stroke-opacity=".18" stroke-width="1.2" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3.2s" repeatCount="indefinite"/></path>
+    <!-- Bottom sweep -->
+    <path d="M240,330 Q365,305 490,300 Q580,310 670,320" stroke="#10b981" stroke-opacity=".18" stroke-width="1.2" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3.3s" repeatCount="indefinite"/></path>
+    <path d="M670,320 Q765,315 860,310 Q950,330 1050,350" stroke="#10b981" stroke-opacity=".15" stroke-width="1.1" stroke-dasharray="5 10"><animate attributeName="stroke-dashoffset" values="0;-60" dur="3.6s" repeatCount="indefinite"/></path>
+    <!-- Verticals and diagonals -->
+    <path d="M500,60 Q520,120 530,180" stroke="#22d3ee" stroke-opacity=".12" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.6s" repeatCount="indefinite"/></path>
+    <path d="M530,180 Q510,240 490,300" stroke="#6366f1" stroke-opacity=".12" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.9s" repeatCount="indefinite"/></path>
+    <path d="M690,70 Q710,135 720,200" stroke="#22d3ee" stroke-opacity=".15" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.4s" repeatCount="indefinite"/></path>
+    <path d="M720,200 Q700,260 670,320" stroke="#8b5cf6" stroke-opacity=".12" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.7s" repeatCount="indefinite"/></path>
+    <path d="M870,55 Q885,118 900,180" stroke="#22d3ee" stroke-opacity=".15" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.5s" repeatCount="indefinite"/></path>
+    <path d="M900,180 Q880,245 860,310" stroke="#10b981" stroke-opacity=".12" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></path>
+    <path d="M1050,120 Q1065,190 1080,260" stroke="#8b5cf6" stroke-opacity=".12" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.8s" repeatCount="indefinite"/></path>
+    <!-- Cross connections -->
+    <path d="M500,60 Q610,130 720,200" stroke="#c4b5fd" stroke-opacity=".08" stroke-width=".8" stroke-dasharray="3 12"><animate attributeName="stroke-dashoffset" values="0;-60" dur="4s" repeatCount="indefinite"/></path>
+    <path d="M720,200 Q840,130 1050,120" stroke="#67e8f9" stroke-opacity=".08" stroke-width=".8" stroke-dasharray="3 12"><animate attributeName="stroke-dashoffset" values="0;-60" dur="4.5s" repeatCount="indefinite"/></path>
   </g>
 
-  <!-- Neural Network Nodes -->
-  <g>
-    <!-- Layer 1 — Input -->
-    <circle cx="710" cy="100" r="18" fill="url(#gc)" filter="url(#blur)"/>
-    <circle cx="710" cy="100" r="5" fill="#00d4ff"><animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="710" cy="180" r="18" fill="url(#gc)" filter="url(#blur)"/>
-    <circle cx="710" cy="180" r="5" fill="#22d3ee"><animate attributeName="r" values="4.5;6;4.5" dur="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="710" cy="260" r="18" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="710" cy="260" r="5" fill="#6366f1"><animate attributeName="r" values="4;5.5;4" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="710" cy="340" r="18" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="710" cy="340" r="5" fill="#8b5cf6"><animate attributeName="r" values="4.5;6;4.5" dur="2.8s" repeatCount="indefinite"/></circle>
-    <!-- Layer 2 — Hidden -->
-    <circle cx="850" cy="72" r="20" fill="url(#gc)" filter="url(#blur)"/>
-    <circle cx="850" cy="72" r="5.5" fill="#00d4ff"><animate attributeName="opacity" values=".7;1;.7" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="148" r="20" fill="url(#gc)" filter="url(#blur)"/>
-    <circle cx="850" cy="148" r="6" fill="#22d3ee"><animate attributeName="r" values="5;7;5" dur="3.1s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="216" r="22" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="850" cy="216" r="6.5" fill="#6366f1"><animate attributeName="r" values="5.5;7.5;5.5" dur="2.7s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="284" r="20" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="850" cy="284" r="5.5" fill="#8b5cf6"><animate attributeName="opacity" values=".7;1;.7" dur="3.3s" repeatCount="indefinite"/></circle>
-    <circle cx="850" cy="352" r="18" fill="url(#ge)" filter="url(#blur)"/>
-    <circle cx="850" cy="352" r="5" fill="#10b981"><animate attributeName="r" values="4;6;4" dur="2.9s" repeatCount="indefinite"/></circle>
-    <!-- Layer 3 — Hidden -->
-    <circle cx="990" cy="104" r="20" fill="url(#gc)" filter="url(#blur)"/>
-    <circle cx="990" cy="104" r="5.5" fill="#00d4ff"><animate attributeName="r" values="4.5;6.5;4.5" dur="3.4s" repeatCount="indefinite"/></circle>
-    <circle cx="990" cy="184" r="22" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="990" cy="184" r="7" fill="#8b5cf6"><animate attributeName="r" values="6;8;6" dur="2.5s" repeatCount="indefinite"/></circle>
-    <circle cx="990" cy="264" r="20" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="990" cy="264" r="5.5" fill="#6366f1"><animate attributeName="opacity" values=".6;1;.6" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="990" cy="336" r="18" fill="url(#ge)" filter="url(#blur)"/>
-    <circle cx="990" cy="336" r="5" fill="#10b981"><animate attributeName="opacity" values=".7;1;.7" dur="2.8s" repeatCount="indefinite"/></circle>
-    <!-- Layer 4 — Output -->
-    <circle cx="1120" cy="148" r="22" fill="url(#gc)" filter="url(#blur)"/>
-    <circle cx="1120" cy="148" r="7" fill="#00d4ff"><animate attributeName="r" values="5.5;8;5.5" dur="2.6s" repeatCount="indefinite"/></circle>
-    <circle cx="1120" cy="224" r="24" fill="url(#gv)" filter="url(#blur)"/>
-    <circle cx="1120" cy="224" r="8" fill="#8b5cf6"><animate attributeName="r" values="6;9;6" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="1120" cy="300" r="22" fill="url(#ge)" filter="url(#blur)"/>
-    <circle cx="1120" cy="300" r="7" fill="#10b981"><animate attributeName="r" values="5.5;8;5.5" dur="2.4s" repeatCount="indefinite"/></circle>
-  </g>
-
-  <!-- Orbiting particle around central output node -->
-  <circle r="3" fill="#c4b5fd">
-    <animateMotion dur="8s" repeatCount="indefinite" path="M1120,224 m-30,0 a30,30 0 1,1 60,0 a30,30 0 1,1 -60,0"/>
-    <animate attributeName="opacity" values=".4;1;.4" dur="8s" repeatCount="indefinite"/>
+  <!-- ═══ DATA PACKETS — glowing circles traveling along paths ═══ -->
+  <!-- Packet 1: top sweep left→right (cyan) -->
+  <circle r="3" fill="#00d4ff" opacity="0">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M270,80 Q385,55 500,60 Q595,50 690,70 Q780,45 870,55 Q960,70 1050,120"/>
+    <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.06;.94;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 2: middle sweep (violet) -->
+  <circle r="3.5" fill="#8b5cf6" opacity="0">
+    <animateMotion dur="6s" begin=".5s" repeatCount="indefinite" path="M300,200 Q415,180 530,180 Q625,185 720,200 Q810,185 900,180 Q990,210 1080,260"/>
+    <animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.06;.94;1" dur="6s" begin=".5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 3: bottom sweep (emerald) -->
+  <circle r="2.5" fill="#10b981" opacity="0">
+    <animateMotion dur="5.5s" begin="1s" repeatCount="indefinite" path="M240,330 Q365,305 490,300 Q580,310 670,320 Q765,315 860,310 Q950,330 1050,350"/>
+    <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.06;.94;1" dur="5.5s" begin="1s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 4: diagonal drop (cyan) -->
+  <circle r="2.5" fill="#22d3ee" opacity="0">
+    <animateMotion dur="3.5s" begin="2s" repeatCount="indefinite" path="M500,60 Q520,120 530,180 Q625,185 720,200"/>
+    <animate attributeName="opacity" values="0;.8;.8;0" keyTimes="0;.08;.92;1" dur="3.5s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 5: vertical cascade right hub (violet) -->
+  <circle r="2" fill="#c4b5fd" opacity="0">
+    <animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M690,70 Q710,135 720,200 Q700,260 670,320"/>
+    <animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.08;.92;1" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 6: hub→hub transfer (bright cyan) -->
+  <circle r="3" fill="#00d4ff" opacity="0">
+    <animateMotion dur="2.5s" begin="3s" repeatCount="indefinite" path="M720,200 Q810,185 900,180"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="2.5s" begin="3s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 7: far right drop (emerald) -->
+  <circle r="2" fill="#10b981" opacity="0">
+    <animateMotion dur="2.8s" begin="0.8s" repeatCount="indefinite" path="M870,55 Q885,118 900,180 Q880,245 860,310"/>
+    <animate attributeName="opacity" values="0;.8;.8;0" keyTimes="0;.08;.92;1" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Packet 8: output burst (violet→emerald) -->
+  <circle r="2.5" fill="#a78bfa" opacity="0">
+    <animateMotion dur="2s" begin="2.5s" repeatCount="indefinite" path="M1050,120 Q1065,190 1080,260"/>
+    <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.1;.9;1" dur="2s" begin="2.5s" repeatCount="indefinite"/>
   </circle>
 
+  <!-- ═══ NEURAL NETWORK NODES ═══ -->
+  <!-- Left zone (behind text, subtle) -->
+  <g opacity=".25">
+    <circle cx="80" cy="100" r="22" fill="url(#gc)" filter="url(#b2)"/><circle cx="80" cy="100" r="3.5" fill="#00d4ff"><animate attributeName="r" values="3;5;3" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="230" r="20" fill="url(#gv)" filter="url(#b2)"/><circle cx="60" cy="230" r="3" fill="#8b5cf6"><animate attributeName="opacity" values=".5;1;.5" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="350" r="18" fill="url(#ge)" filter="url(#b2)"/><circle cx="140" cy="350" r="3" fill="#10b981"><animate attributeName="r" values="2.5;4;2.5" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="270" cy="80" r="20" fill="url(#gc)" filter="url(#b2)"/><circle cx="270" cy="80" r="3.5" fill="#22d3ee"><animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="200" r="22" fill="url(#gv)" filter="url(#b2)"/><circle cx="300" cy="200" r="4" fill="#8b5cf6"><animate attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="330" r="18" fill="url(#ge)" filter="url(#b2)"/><circle cx="240" cy="330" r="3" fill="#10b981"><animate attributeName="r" values="2.5;4;2.5" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- Right zone (main network) -->
+  <circle cx="500" cy="60" r="24" fill="url(#gc)" filter="url(#b)"/><circle cx="500" cy="60" r="5" fill="#00d4ff"><animate attributeName="r" values="4;6.5;4" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="530" cy="180" r="26" fill="url(#gv)" filter="url(#b)"/><circle cx="530" cy="180" r="5.5" fill="#8b5cf6"><animate attributeName="r" values="4.5;7;4.5" dur="3.1s" repeatCount="indefinite"/></circle>
+  <circle cx="490" cy="300" r="22" fill="url(#ge)" filter="url(#b)"/><circle cx="490" cy="300" r="4.5" fill="#10b981"><animate attributeName="r" values="3.5;6;3.5" dur="2.6s" repeatCount="indefinite"/></circle>
+  <circle cx="690" cy="70" r="26" fill="url(#gc)" filter="url(#b)"/><circle cx="690" cy="70" r="5.5" fill="#22d3ee"><animate attributeName="opacity" values=".6;1;.6" dur="2.2s" repeatCount="indefinite"/></circle>
+  <!-- Hub node 1 (720,200) with orbit ring -->
+  <circle cx="720" cy="200" r="40" fill="url(#gv)" filter="url(#b2)"/>
+  <circle cx="720" cy="200" r="30" fill="none" stroke="#8b5cf6" stroke-opacity=".15"><animate attributeName="stroke-opacity" values=".08;.25;.08" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="720" cy="200" r="8" fill="#8b5cf6"><animate attributeName="r" values="6;9;6" dur="2.5s" repeatCount="indefinite"/></circle>
+  <circle r="2.5" fill="#c4b5fd"><animateMotion dur="6s" repeatCount="indefinite" path="M720,200 m-30,0 a30,30 0 1,1 60,0 a30,30 0 1,1 -60,0"/><animate attributeName="opacity" values=".3;1;.3" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="670" cy="320" r="24" fill="url(#ge)" filter="url(#b)"/><circle cx="670" cy="320" r="5" fill="#10b981"><animate attributeName="r" values="4;6.5;4" dur="2.9s" repeatCount="indefinite"/></circle>
+  <circle cx="870" cy="55" r="24" fill="url(#gc)" filter="url(#b)"/><circle cx="870" cy="55" r="5" fill="#00d4ff"><animate attributeName="r" values="4;6;4" dur="3.4s" repeatCount="indefinite"/></circle>
+  <!-- Hub node 2 (900,180) with orbit ring -->
+  <circle cx="900" cy="180" r="36" fill="url(#gc)" filter="url(#b2)"/>
+  <circle cx="900" cy="180" r="26" fill="none" stroke="#00d4ff" stroke-opacity=".12"><animate attributeName="stroke-opacity" values=".06;.2;.06" dur="3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="900" cy="180" r="7" fill="#00d4ff"><animate attributeName="r" values="5.5;8.5;5.5" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle r="2" fill="#67e8f9"><animateMotion dur="5s" repeatCount="indefinite" path="M900,180 m-26,0 a26,26 0 1,1 52,0 a26,26 0 1,1 -52,0"/><animate attributeName="opacity" values=".3;1;.3" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="860" cy="310" r="22" fill="url(#ge)" filter="url(#b)"/><circle cx="860" cy="310" r="4.5" fill="#10b981"><animate attributeName="opacity" values=".5;1;.5" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="120" r="26" fill="url(#gv)" filter="url(#b)"/><circle cx="1050" cy="120" r="6" fill="#8b5cf6"><animate attributeName="r" values="4.5;7;4.5" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1080" cy="260" r="24" fill="url(#ge)" filter="url(#b)"/><circle cx="1080" cy="260" r="5" fill="#10b981"><animate attributeName="r" values="4;6.5;4" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="350" r="18" fill="url(#gv)" filter="url(#b)"/><circle cx="1050" cy="350" r="3.5" fill="#c4b5fd"><animate attributeName="opacity" values=".4;1;.4" dur="3.5s" repeatCount="indefinite"/></circle>
+
+  <!-- Sparkle effects near hub nodes -->
+  <circle cx="740" cy="185" r="0" fill="#c4b5fd" opacity="0"><animate attributeName="r" values="0;4;0" dur="3s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="3s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="700" cy="215" r="0" fill="#a78bfa" opacity="0"><animate attributeName="r" values="0;3;0" dur="2.5s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.5;0" dur="2.5s" begin="1.5s" repeatCount="indefinite"/></circle>
+  <circle cx="920" cy="168" r="0" fill="#67e8f9" opacity="0"><animate attributeName="r" values="0;3.5;0" dur="2.8s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.5;0" dur="2.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+  <circle cx="885" cy="195" r="0" fill="#22d3ee" opacity="0"><animate attributeName="r" values="0;3;0" dur="3.2s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.4;0" dur="3.2s" begin="2s" repeatCount="indefinite"/></circle>
+
+  <!-- ═══ TEXT CONTENT ═══ -->
   <!-- Accent bar -->
-  <path d="M60 56h56" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M56 52h60" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"/>
 
   <!-- Name -->
-  <text x="60" y="120" fill="#f0f3ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="52" font-weight="700" letter-spacing="-1.5">Safalta Saxena</text>
+  <text x="56" y="118" fill="#f0f3ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="52" font-weight="700" letter-spacing="-1.5">Safalta Saxena</text>
 
-  <!-- Title -->
-  <text x="62" y="160" fill="#a5b0d0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" letter-spacing="2.5">AI ENGINEER  ×  BACKEND SYSTEMS</text>
+  <!-- Subtitle -->
+  <text x="58" y="156" fill="#8b92b8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" letter-spacing="3">AI ENGINEER  ×  BACKEND SYSTEMS</text>
 
   <!-- Status indicators -->
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
-    <circle cx="72" cy="197" r="4" fill="#10b981"><animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/></circle>
-    <text x="84" y="201" fill="#6ee7b7">AVAILABLE FOR INTERNSHIPS</text>
-    <circle cx="72" cy="221" r="4" fill="#00d4ff"><animate attributeName="opacity" values="1;.5;1" dur="2.4s" repeatCount="indefinite"/></circle>
-    <text x="84" y="225" fill="#67e8f9">BUILDING AT SOCIVO (UK)</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5">
+    <circle cx="68" cy="192" r="4" fill="#10b981"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="80" y="196" fill="#6ee7b7">OPEN TO ENGINEERING INTERNSHIPS</text>
+    <circle cx="68" cy="216" r="4" fill="#00d4ff"><animate attributeName="opacity" values="1;.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="80" y="220" fill="#67e8f9">FREELANCE AI ENGINEER @ SOCIVO (UK)</text>
   </g>
 
   <!-- Typing text rotation -->
-  <g fill="#8beaff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">
-    <text x="62" y="275" clip-path="url(#t1)">Designing agentic AI with guardrails and memory</text>
-    <text x="62" y="275" clip-path="url(#t2)">Engineering reliable backends and data pipelines</text>
-    <text x="62" y="275" clip-path="url(#t3)">KIIT CSE · 9.55 CGPA · applied AI × systems</text>
+  <g fill="#7dd3fc" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15">
+    <text x="58" y="268" clip-path="url(#t1)">Designing agentic AI with memory and guardrails</text>
+    <text x="58" y="268" clip-path="url(#t2)">Engineering reliable backends and data pipelines</text>
+    <text x="58" y="268" clip-path="url(#t3)">KIIT CSE · 9.55 CGPA · applied AI × systems</text>
   </g>
 
   <!-- Blinking cursor -->
-  <rect x="62" y="284" width="8" height="18" rx="2" fill="#8beaff">
+  <rect x="58" y="276" width="8" height="17" rx="2" fill="#7dd3fc">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Bottom status bar -->
-  <text x="60" y="370" fill="#5a6382" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2">BHUBANESWAR, INDIA  ·  KIIT UNIVERSITY  ·  B.TECH CSE 2024–2028</text>
+  <!-- Bottom metrics bar -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#4a5272" letter-spacing="1.5">
+    <text x="56" y="340">BHUBANESWAR, INDIA</text>
+    <text x="250" y="340">·</text>
+    <text x="270" y="340">KIIT UNIVERSITY</text>
+    <text x="430" y="340">·</text>
+    <text x="450" y="340">B.TECH CSE 2024–2028</text>
+  </g>
+
+  <!-- Quick-glance metrics -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <text x="56" y="384" font-size="22" font-weight="700" fill="#00d4ff">9.55</text>
+    <text x="130" y="384" font-size="9" fill="#4a5272" letter-spacing="1">CGPA</text>
+    <text x="190" y="384" font-size="22" font-weight="700" fill="#8b5cf6">350+</text>
+    <text x="268" y="384" font-size="9" fill="#4a5272" letter-spacing="1">LEETCODE</text>
+    <text x="348" y="384" font-size="22" font-weight="700" fill="#10b981">1st</text>
+    <text x="392" y="384" font-size="9" fill="#4a5272" letter-spacing="1">ICDCIT HACK</text>
+    <text x="498" y="384" font-size="22" font-weight="700" fill="#f59e0b">200+</text>
+    <text x="566" y="384" font-size="9" fill="#4a5272" letter-spacing="1">TESTS</text>
+  </g>
 </svg>

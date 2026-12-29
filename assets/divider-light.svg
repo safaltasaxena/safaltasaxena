@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12" role="img">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0891b2" stop-opacity="0"/><stop offset=".2" stop-color="#0891b2"/><stop offset=".5" stop-color="#7c3aed"/><stop offset=".8" stop-color="#059669"/><stop offset="1" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="6" x2="900" y2="6" stroke="url(#a)" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="8 14">
+    <animate attributeName="stroke-dashoffset" values="0;-88" dur="4s" repeatCount="indefinite"/>
+  </line>
+  <circle r="2" fill="#7c3aed" opacity="0">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M0,6 L900,6"/>
+    <animate attributeName="opacity" values="0;.6;.6;0" keyTimes="0;.05;.95;1" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
