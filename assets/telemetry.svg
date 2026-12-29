@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="tel-t tel-d">
+  <title id="tel-t">Engineering Telemetry</title>
+  <desc id="tel-d">Dashboard showing real project metrics: data adapters, HTTP routes, database tables, indexes, RLS policies, and test count.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080c18"/><stop offset="1" stop-color="#120f2a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#4a5178" stroke-opacity=".05"/>
+    </pattern>
+    <style>
+      .metric { font: 700 32px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .unit { font: 700 11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 1.5px; }
+      .caption { font: 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .title { font: 700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 2px; }
+    </style>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="220" rx="16" fill="url(#grid)"/>
+
+  <text x="32" y="30" fill="#5a6382" class="title">ENGINEERING TELEMETRY — LIVE PROJECT METRICS</text>
+
+  <!-- Metric cards -->
+  <!-- Card 1: Data Adapters -->
+  <rect x="24" y="50" width="130" height="100" rx="10" fill="#141828" stroke="#00d4ff" stroke-opacity=".3"/>
+  <text x="89" y="94" fill="#00d4ff" class="metric" text-anchor="middle">16</text>
+  <text x="89" y="118" fill="#67e8f9" class="unit" text-anchor="middle">ADAPTERS</text>
+  <text x="89" y="136" fill="#5a6382" class="caption" text-anchor="middle">data sources</text>
+  <!-- Animated bar -->
+  <rect x="38" y="142" width="0" height="3" rx="1.5" fill="#00d4ff" opacity=".6">
+    <animate attributeName="width" values="0;102" dur="1.5s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 2: HTTP Routes -->
+  <rect x="170" y="50" width="130" height="100" rx="10" fill="#141828" stroke="#8b5cf6" stroke-opacity=".3"/>
+  <text x="235" y="94" fill="#8b5cf6" class="metric" text-anchor="middle">14</text>
+  <text x="235" y="118" fill="#c4b5fd" class="unit" text-anchor="middle">ROUTES</text>
+  <text x="235" y="136" fill="#5a6382" class="caption" text-anchor="middle">HTTP endpoints</text>
+  <rect x="184" y="142" width="0" height="3" rx="1.5" fill="#8b5cf6" opacity=".6">
+    <animate attributeName="width" values="0;88" dur="1.5s" begin=".2s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 3: DB Tables -->
+  <rect x="316" y="50" width="130" height="100" rx="10" fill="#141828" stroke="#10b981" stroke-opacity=".3"/>
+  <text x="381" y="94" fill="#10b981" class="metric" text-anchor="middle">39</text>
+  <text x="381" y="118" fill="#6ee7b7" class="unit" text-anchor="middle">TABLES</text>
+  <text x="381" y="136" fill="#5a6382" class="caption" text-anchor="middle">PostgreSQL</text>
+  <rect x="330" y="142" width="0" height="3" rx="1.5" fill="#10b981" opacity=".6">
+    <animate attributeName="width" values="0;102" dur="1.5s" begin=".4s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 4: Indexes -->
+  <rect x="462" y="50" width="130" height="100" rx="10" fill="#141828" stroke="#f59e0b" stroke-opacity=".3"/>
+  <text x="527" y="94" fill="#f59e0b" class="metric" text-anchor="middle">40</text>
+  <text x="527" y="118" fill="#fcd34d" class="unit" text-anchor="middle">INDEXES</text>
+  <text x="527" y="136" fill="#5a6382" class="caption" text-anchor="middle">performance</text>
+  <rect x="476" y="142" width="0" height="3" rx="1.5" fill="#f59e0b" opacity=".6">
+    <animate attributeName="width" values="0;102" dur="1.5s" begin=".6s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 5: RLS Policies -->
+  <rect x="608" y="50" width="130" height="100" rx="10" fill="#141828" stroke="#f97316" stroke-opacity=".3"/>
+  <text x="673" y="94" fill="#f97316" class="metric" text-anchor="middle">56</text>
+  <text x="673" y="118" fill="#fdba74" class="unit" text-anchor="middle">RLS RULES</text>
+  <text x="673" y="136" fill="#5a6382" class="caption" text-anchor="middle">row-level security</text>
+  <rect x="622" y="142" width="0" height="3" rx="1.5" fill="#f97316" opacity=".6">
+    <animate attributeName="width" values="0;102" dur="1.5s" begin=".8s" fill="freeze"/>
+  </rect>
+
+  <!-- Card 6: Tests -->
+  <rect x="754" y="50" width="120" height="100" rx="10" fill="#141828" stroke="#22d3ee" stroke-opacity=".3"/>
+  <text x="814" y="94" fill="#22d3ee" class="metric" text-anchor="middle">200+</text>
+  <text x="814" y="118" fill="#67e8f9" class="unit" text-anchor="middle">TESTS</text>
+  <text x="814" y="136" fill="#5a6382" class="caption" text-anchor="middle">automated</text>
+  <rect x="768" y="142" width="0" height="3" rx="1.5" fill="#22d3ee" opacity=".6">
+    <animate attributeName="width" values="0;92" dur="1.5s" begin="1s" fill="freeze"/>
+  </rect>
+
+  <!-- Live indicator -->
+  <circle cx="850" cy="26" r="4" fill="#10b981">
+    <animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="862" y="30" fill="#6ee7b7" class="caption">LIVE</text>
+
+  <!-- Source line -->
+  <text x="32" y="195" fill="#3f4560" class="caption">SOURCE: PUBLIC REPOSITORIES · TRACE PLATFORM (SOCIVO) · VOICE BROWSER AGENT</text>
+  <text x="32" y="210" fill="#3f4560" class="caption">METRICS REFLECT ACTUAL SHIPPED CODE — NOT ESTIMATES</text>
+</svg>

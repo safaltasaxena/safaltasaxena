@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="ad-t">
+  <title id="ad-t">AgentDoctor architecture</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e1a"/><stop offset="1" stop-color="#120f2a"/>
+    </linearGradient>
+    <style>
+      .l { font: 700 9px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 1px; }
+      .s { font: 8px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    </style>
+  </defs>
+  <rect width="440" height="160" rx="10" fill="url(#bg)" stroke="#2a2f4a"/>
+
+  <!-- Query -->
+  <rect x="10" y="50" width="65" height="45" rx="6" fill="#141828" stroke="#00d4ff" stroke-opacity=".5"/>
+  <text x="42" y="68" fill="#00d4ff" class="l" text-anchor="middle">QUERY</text>
+  <text x="42" y="82" fill="#67e8f9" class="s" text-anchor="middle">tech Q&amp;A</text>
+
+  <line x1="75" y1="72" x2="100" y2="72" stroke="#00d4ff" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-32" dur="1.5s" repeatCount="indefinite"/></line>
+
+  <!-- RAG Retrieval -->
+  <rect x="105" y="40" width="80" height="65" rx="8" fill="#141828" stroke="#8b5cf6" stroke-opacity=".5"/>
+  <text x="145" y="58" fill="#c4b5fd" class="l" text-anchor="middle">RAG</text>
+  <text x="145" y="72" fill="#a78bfa" class="s" text-anchor="middle">LangChain</text>
+  <text x="145" y="84" fill="#a78bfa" class="s" text-anchor="middle">Ollama</text>
+  <text x="145" y="96" fill="#a78bfa" class="s" text-anchor="middle">embeddings</text>
+
+  <line x1="185" y1="72" x2="215" y2="72" stroke="#8b5cf6" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-32" dur="1.8s" repeatCount="indefinite"/></line>
+
+  <!-- LangGraph Router -->
+  <rect x="220" y="40" width="80" height="65" rx="8" fill="#141828" stroke="#10b981" stroke-opacity=".5"/>
+  <text x="260" y="58" fill="#10b981" class="l" text-anchor="middle">LANGGRAPH</text>
+  <text x="260" y="72" fill="#6ee7b7" class="s" text-anchor="middle">conditional</text>
+  <text x="260" y="84" fill="#6ee7b7" class="s" text-anchor="middle">routing</text>
+  <text x="260" y="96" fill="#6ee7b7" class="s" text-anchor="middle">scope check</text>
+
+  <line x1="300" y1="55" x2="330" y2="40" stroke="#10b981" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-32" dur="2s" repeatCount="indefinite"/></line>
+  <line x1="300" y1="90" x2="330" y2="100" stroke="#f97316" stroke-opacity=".4" stroke-width="1" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-32" dur="1.7s" repeatCount="indefinite"/></line>
+
+  <!-- Verify -->
+  <rect x="335" y="18" width="90" height="42" rx="6" fill="#141828" stroke="#facc15" stroke-opacity=".5"/>
+  <text x="380" y="36" fill="#facc15" class="l" text-anchor="middle">VERIFY</text>
+  <text x="380" y="50" fill="#fde68a" class="s" text-anchor="middle">grounding</text>
+
+  <!-- Abstain / Retry -->
+  <rect x="335" y="80" width="90" height="42" rx="6" fill="#141828" stroke="#f97316" stroke-opacity=".5"/>
+  <text x="380" y="98" fill="#f97316" class="l" text-anchor="middle">RETRY</text>
+  <text x="380" y="112" fill="#fdba74" class="s" text-anchor="middle">bounded · abstain</text>
+
+  <!-- Retry feedback loop -->
+  <path d="M335 101 Q310 120 260 105" fill="none" stroke="#f97316" stroke-opacity=".25" stroke-width="1" stroke-dasharray="3 6">
+    <animate attributeName="stroke-dashoffset" values="0;-36" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Observability -->
+  <text x="220" y="145" fill="#22d3ee" class="s" text-anchor="middle">Langfuse observability</text>
+  <text x="220" y="155" fill="#5a6382" class="s" text-anchor="middle">7 eval scenarios · prompt-injection handling · safe abstention</text>
+</svg>

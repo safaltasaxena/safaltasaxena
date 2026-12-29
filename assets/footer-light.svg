@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-labelledby="ft-t">
+  <title id="ft-t">Profile footer</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f7fc"/><stop offset="1" stop-color="#eeedf6"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#94a0c8" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="120" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="120" rx="16" fill="url(#grid)"/>
+
+  <g fill="none" stroke-linecap="round">
+    <line x1="0" y1="20" x2="900" y2="20" stroke="url(#ac)" stroke-opacity=".1" stroke-width="1" stroke-dasharray="8 16">
+      <animate attributeName="stroke-dashoffset" values="0;-96" dur="4s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="100" x2="900" y2="100" stroke="url(#ac)" stroke-opacity=".07" stroke-width="1" stroke-dasharray="6 18">
+      <animate attributeName="stroke-dashoffset" values="0;96" dur="5s" repeatCount="indefinite"/>
+    </line>
+  </g>
+
+  <text x="450" y="50" fill="#2d3250" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1">Build useful things. Measure what matters. Keep humans in control.</text>
+  <text x="450" y="78" fill="#7c829e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" text-anchor="middle" letter-spacing="1.5">LINKEDIN  ·  EMAIL  ·  LEETCODE  ·  GITHUB</text>
+  <text x="450" y="100" fill="#94a0c8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" text-anchor="middle" letter-spacing="1">ENGINEERING EVIDENCE FIRST  ·  CLIENT DETAILS STAY PRIVATE</text>
+
+  <circle cx="30" cy="60" r="2" fill="#0891b2" opacity=".4">
+    <animate attributeName="opacity" values=".15;.5;.15" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="870" cy="60" r="2" fill="#7c3aed" opacity=".4">
+    <animate attributeName="opacity" values=".15;.5;.15" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -6,10 +6,55 @@ The profile is the `safaltasaxena/safaltasaxena` repository. These files are loc
 
 1. Enable GitHub Actions for the profile repository.
 2. Open **Actions → Profile activity → Run workflow** and run it on the default branch.
-3. The workflow replaces the contribution placeholders and refreshes `assets/github-stats.svg`. It runs again weekly.
-4. No personal access token or repository secret is required. The workflow has only `contents: write` permission so it can commit generated assets.
+3. The workflow generates:
+   - Contribution snake animations (`assets/contribution-snake*.svg`)
+   - 3D contribution graph (`assets/contrib-3d-dark.svg`, `assets/contrib-3d-light.svg`)
+   - Public repository statistics (`assets/github-stats*.svg`)
+4. It runs again weekly (Monday 04:17 UTC).
+5. No personal access token or repository secret is required beyond the default `GITHUB_TOKEN`. The workflow has only `contents: write` permission.
 
-The statistics image uses GitHub's unauthenticated public REST API. It reports the public repository count, stars on non-fork repositories, and a count of non-fork repositories by GitHub's primary-language classification. It does not expose private repository names or private contribution data.
+## External service dependencies
+
+| Service | Used for | Fallback |
+|---|---|---|
+| [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Streak card in README | Remove the `<img>` tag |
+| [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats) | Top languages card | Remove the `<img>` tag |
+| [LeetCard](https://github.com/JacobLinCool/LeetCode-Stats-Card) | LeetCode heatmap | Remove the `<img>` tag |
+| [Skill Icons](https://github.com/tandpfun/skill-icons) | Technology icons | Replace with text |
+| [Platane/snk](https://github.com/Platane/snk) | Contribution snake | Workflow-generated; already local |
+| [3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib) | 3D contribution chart | Workflow-generated; already local |
+| Local `scripts/update_github_stats.py` | Stats SVG | Workflow-generated; already local |
+
+External badge services (streak, top-langs, leetcard, skill-icons) are loaded at view time and may occasionally be slow or down. All custom SVG assets and the stats card are self-generated and committed to the repo.
+
+## Asset inventory
+
+```
+assets/
+├── hero.svg / hero-light.svg             — Neural network hero banner
+├── terminal.svg / terminal-light.svg     — Boot sequence terminal
+├── ai-architecture.svg / -light.svg      — Agentic AI pipeline diagram
+├── backend-infra.svg / -light.svg        — Backend infrastructure diagram
+├── telemetry.svg / -light.svg            — Engineering metrics dashboard
+├── footer.svg / footer-light.svg         — Animated footer
+├── github-stats.svg / -light.svg         — Auto-generated stats card
+├── contribution-snake.svg / -dark.svg    — Auto-generated snake animation
+├── contrib-3d-dark.svg / -light.svg      — Auto-generated 3D contributions
+├── projects/
+│   ├── voice-agent.svg                   — Mini architecture diagram
+│   ├── smart-assistant.svg               — Mini architecture diagram
+│   └── agent-doctor.svg                  — Mini architecture diagram
+├── icons/                                — Legacy category icons (unused by new README)
+└── hero-mobile*.svg, terminal-mobile*.svg — Legacy mobile variants (unused)
+```
+
+## Design system
+
+- **Dark:** Midnight navy (`#080c18` → `#120f2a`) with electric cyan (`#00d4ff`), violet (`#8b5cf6`), emerald (`#10b981`)
+- **Light:** Soft indigo (`#f6f7fc` → `#eeedf6`) with deeper accent variants
+- **Typography:** `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`
+- **Animations:** SVG SMIL (animate, animateMotion) with animated dash patterns, opacity pulses, and staggered fade-ins
+- All custom SVGs include dark and light variants using `<picture>` / `<source media="(prefers-color-scheme: light)">`
 
 ## Updating profile details
 
@@ -17,16 +62,13 @@ The statistics image uses GitHub's unauthenticated public REST API. It reports t
 - LeetCode and CodeChef URLs are taken from the GitHub profile's public social links. Update ratings and solved counts only after checking those live profiles.
 - Add a resume link only after uploading an approved public copy; do not commit a private or confidential resume.
 - Recheck academic period and CGPA whenever the figure changes.
-- Keep “Exploring” technologies separate from skills demonstrated in public projects.
-- If changing colors, update both light and dark variants under `assets/`.
+- Update engineering telemetry metrics in `assets/telemetry.svg` and `assets/telemetry-light.svg` when project metrics change.
+- If changing colors, update both light and dark variants consistently across all SVG pairs.
 
-## Widget choices
+## GitHub rendering notes
 
-- The hero and terminal are local SVGs so their layout and theme variants do not depend on a hosted banner or typing service. Their simple SVG animations degrade to readable static text.
-- Platane/snk is used for the contribution animation because it generates theme-specific SVGs from the actual contribution calendar. Its action is pinned to a verified commit; GitHub Actions checks out a verified `actions/checkout` commit.
-- The local stats SVG is generated from GitHub's public REST API instead of relying on an external stats-card server.
-- Capsule Render and readme-typing-svg were not added because custom local graphics cover the same role without a runtime service dependency. Pac-Man was not chosen because the game treatment is less aligned with a restrained engineering portfolio. Metrics and profile-3D-contrib add more visual surface and token/workflow configuration than this profile needs. Shields are reserved for a few cases where a badge communicates information better than text; a badge wall is intentionally avoided. Technology categories use small local SVG glyphs and text instead of remote icon endpoints.
-
-## Manual link review
-
-The current README links LinkedIn, email, GitHub, LeetCode, CodeChef, and each featured public project. A resume link is omitted until an approved public copy is available.
+- SVGs use SMIL animations (`<animate>`, `<animateMotion>`) which GitHub renders correctly.
+- No JavaScript or iframes are used. `<foreignObject>` is avoided for compatibility.
+- `<picture>` elements with `<source media="(prefers-color-scheme: ...)">` handle light/dark switching.
+- `<filter>` elements (Gaussian blur for node glow) render on GitHub desktop; they degrade to sharp edges on some mobile clients.
+- External service images are loaded via `<img>` through GitHub's camo proxy and may cache for up to 24 hours.

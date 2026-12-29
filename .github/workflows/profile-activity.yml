@@ -15,13 +15,28 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
 
-      - name: Generate contribution animations
+      - name: Generate contribution snake animations
         uses: Platane/snk@a69d1dbca7a94c2ef0edf10dcd9e19982d74dd39
         with:
           github_user_name: safaltasaxena
           outputs: |
             assets/contribution-snake.svg?palette=github-light&color_snake=%23765BFF
-            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%2300D9FF
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%2300D4FF
+
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: safaltasaxena
+
+      - name: Move 3D contribution output
+        run: |
+          if [ -f profile-3d-contrib/profile-night-rainbow.svg ]; then
+            cp profile-3d-contrib/profile-night-rainbow.svg assets/contrib-3d-dark.svg
+          fi
+          if [ -f profile-3d-contrib/profile-south-season-animate.svg ]; then
+            cp profile-3d-contrib/profile-south-season-animate.svg assets/contrib-3d-light.svg
+          fi
 
       - name: Refresh public repository statistics
         run: python3 scripts/update_github_stats.py

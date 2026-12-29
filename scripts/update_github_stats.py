@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate a small, dependency-free SVG summary of public GitHub activity."""
+"""Generate dependency-free SVG summaries of public GitHub activity in dark and light themes."""
 
 from __future__ import annotations
 
@@ -14,13 +14,38 @@ USERNAME = "safaltasaxena"
 ASSETS = Path(__file__).resolve().parents[1] / "assets"
 API = "https://api.github.com"
 
+THEMES = {
+    "dark": {
+        "bg": ("#080c18", "#120f2a"),
+        "border": "#2a2f4a",
+        "label": "#a5b0d0",
+        "value": "#f0f3ff",
+        "caption": "#5a6382",
+        "metric": "#f0f3ff",
+        "bars": ("#00d4ff", "#8b5cf6", "#10b981", "#f59e0b", "#f97316"),
+        "card_bg": "#141828",
+        "accent_bar": "#00d4ff",
+    },
+    "light": {
+        "bg": ("#f6f7fc", "#eeedf6"),
+        "border": "#c8cce0",
+        "label": "#4a5578",
+        "value": "#1a1f36",
+        "caption": "#7c829e",
+        "metric": "#1a1f36",
+        "bars": ("#0891b2", "#7c3aed", "#059669", "#d97706", "#ea580c"),
+        "card_bg": "#ffffff",
+        "accent_bar": "#0891b2",
+    },
+}
+
 
 def get_json(url: str) -> dict | list:
     request = urllib.request.Request(
         url,
         headers={
             "Accept": "application/vnd.github+json",
-            "User-Agent": "safaltasaxena-profile-stats",
+            "User-Agent": "profile-stats",
             "X-GitHub-Api-Version": "2022-11-28",
         },
     )
@@ -29,6 +54,7 @@ def get_json(url: str) -> dict | list:
 
 
 def render(theme: str) -> str:
+    t = THEMES[theme]
     profile = get_json(f"{API}/users/{USERNAME}")
     repos = get_json(
         f"{API}/users/{USERNAME}/repos?per_page=100&type=owner&sort=updated"
@@ -36,66 +62,63 @@ def render(theme: str) -> str:
     if not isinstance(profile, dict) or not isinstance(repos, list):
         raise TypeError("GitHub API returned an unexpected response shape")
 
-    original_repos = [repo for repo in repos if not repo.get("fork", False)]
-    stars = sum(int(repo.get("stargazers_count", 0)) for repo in original_repos)
-    languages = Counter(
-        repo["language"] for repo in original_repos if repo.get("language")
-    )
-    top_languages = languages.most_common(5)
-    max_count = max((count for _, count in top_languages), default=1)
+    original = [r for r in repos if not r.get("fork", False)]
+    stars = sum(int(r.get("stargazers_count", 0)) for r in original)
+    languages = Counter(r["language"] for r in original if r.get("language"))
+    top_langs = languages.most_common(5)
+    max_count = max((c for _, c in top_langs), default=1)
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    if theme == "light":
-        background = ("#f8f9ff", "#edf1ff")
-        border = "#d6dced"
-        label = "#46516d"
-        value = "#1c2540"
-        caption = "#66708a"
-        bars_palette = ("#087eaa", "#6446d8", "#8c48c6", "#26896d", "#aa6b16")
-    else:
-        background = ("#10172a", "#17152e")
-        border = "#343957"
-        label = "#aab4d1"
-        value = "#f0f3ff"
-        caption = "#7783a6"
-        bars_palette = ("#54d8ed", "#8570f4", "#c181f2", "#68c5a5", "#f0b765")
+    repo_count = int(profile.get("public_repos", 0))
 
-    bars = []
-    for index, (language, count) in enumerate(top_languages):
-        y = 116 + index * 29
-        width = round(300 * count / max_count)
-        safe_language = html.escape(language)
-        bars.append(
-            f'<text x="333" y="{y + 14}" fill="{label}" class="label">{safe_language}</text>'
-            f'<rect x="455" y="{y}" width="{width}" height="16" rx="8" '
-            f'fill="{bars_palette[index]}"/>'
-            f'<text x="773" y="{y + 14}" fill="{value}" class="value">{count}</text>'
+    bars_svg = []
+    for i, (lang, count) in enumerate(top_langs):
+        y = 130 + i * 28
+        w = round(240 * count / max_count)
+        safe = html.escape(lang)
+        bars_svg.append(
+            f'<text x="380" y="{y + 13}" fill="{t["label"]}" class="label">{safe}</text>'
+            f'<rect x="500" y="{y}" width="{w}" height="16" rx="8" fill="{t["bars"][i]}"/>'
+            f'<text x="755" y="{y + 13}" fill="{t["value"]}" class="val">{count}</text>'
         )
-    if not bars:
-        bars.append(
-            f'<text x="333" y="130" fill="{label}" class="label">No public language data</text>'
+    if not bars_svg:
+        bars_svg.append(
+            f'<text x="380" y="143" fill="{t["label"]}" class="label">No public language data</text>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub public activity summary for {USERNAME}</title>
-  <desc id="desc">{int(profile.get("public_repos", 0))} public repositories, {stars} stars on original public repositories, and a count of original repositories by primary language. Updated {updated}.</desc>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="stats-t stats-d">
+  <title id="stats-t">GitHub public activity for {USERNAME}</title>
+  <desc id="stats-d">{repo_count} public repos, {stars} stars, top languages by repo count. Updated {updated}.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{background[0]}"/><stop offset="1" stop-color="{background[1]}"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t['bg'][0]}"/><stop offset="1" stop-color="{t['bg'][1]}"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="{t['border']}" stroke-opacity=".06"/></pattern>
     <style>
-      .label {{ font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
-      .value {{ font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
-      .metric {{ fill: {value}; font: 700 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
-      .caption {{ fill: {caption}; font: 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }}
+      .label {{ font: 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }}
+      .val {{ font: 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }}
+      .metric {{ fill: {t['metric']}; font: 700 36px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }}
+      .unit {{ fill: {t['caption']}; font: 700 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 1.5px; }}
+      .caption {{ fill: {t['caption']}; font: 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 1px; }}
     </style>
   </defs>
-  <rect width="900" height="286" rx="18" fill="url(#bg)" stroke="{border}"/>
-  <text x="32" y="36" fill="{caption}" class="caption">PUBLIC REPOSITORY SNAPSHOT</text>
-  <text x="32" y="83" class="metric">{int(profile.get("public_repos", 0))}</text>
-  <text x="32" y="103" fill="{caption}" class="caption">PUBLIC REPOS</text>
-  <text x="182" y="83" class="metric">{stars}</text>
-  <text x="182" y="103" fill="{caption}" class="caption">STARS · ORIGINAL REPOS</text>
-  <text x="333" y="83" fill="{caption}" class="caption">PRIMARY LANGUAGE · ORIGINAL PUBLIC REPOS (REPO COUNT)</text>
-  {''.join(bars)}
-  <text x="32" y="265" fill="{caption}" class="caption">SOURCE: GITHUB PUBLIC REST API · UPDATED {updated}</text>
+  <rect width="900" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="32" y="30" class="caption">PUBLIC REPOSITORY SNAPSHOT</text>
+
+  <!-- Metric cards -->
+  <rect x="24" y="50" width="160" height="68" rx="10" fill="{t['card_bg']}" stroke="{t['bars'][0]}" stroke-opacity=".3"/>
+  <text x="104" y="86" class="metric" text-anchor="middle">{repo_count}</text>
+  <text x="104" y="108" class="unit" text-anchor="middle">PUBLIC REPOS</text>
+
+  <rect x="200" y="50" width="160" height="68" rx="10" fill="{t['card_bg']}" stroke="{t['bars'][1]}" stroke-opacity=".3"/>
+  <text x="280" y="86" class="metric" text-anchor="middle">{stars}</text>
+  <text x="280" y="108" class="unit" text-anchor="middle">STARS</text>
+
+  <!-- Language section -->
+  <text x="380" y="108" class="caption">PRIMARY LANGUAGE (REPO COUNT)</text>
+  {''.join(bars_svg)}
+
+  <text x="32" y="285" class="caption">SOURCE: GITHUB PUBLIC REST API · UPDATED {updated}</text>
 </svg>
 """
 
@@ -103,7 +126,8 @@ def render(theme: str) -> str:
 def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     for theme in ("dark", "light"):
-        output = ASSETS / ("github-stats-light.svg" if theme == "light" else "github-stats.svg")
+        suffix = "-light" if theme == "light" else ""
+        output = ASSETS / f"github-stats{suffix}.svg"
         output.write_text(render(theme), encoding="utf-8")
         print(f"Wrote {output.relative_to(ASSETS.parent)}")
 

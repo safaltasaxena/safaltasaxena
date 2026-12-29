@@ -1,64 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Safalta Saxena — Software Engineering × Applied AI</title>
-  <desc id="desc">A dark navy portfolio banner with animated cyan and violet signal paths, introducing Safalta Saxena.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="hero-t hero-d">
+  <title id="hero-t">Safalta Saxena — AI Engineer × Backend Systems</title>
+  <desc id="hero-d">Futuristic command-center banner with an animated neural network visualization.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.58" stop-color="#11152b"/>
-      <stop offset="1" stop-color="#17122d"/>
+      <stop offset="0" stop-color="#080c18"/><stop offset=".5" stop-color="#0d1225"/><stop offset="1" stop-color="#120f2a"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#55e6ff"/>
-      <stop offset="0.55" stop-color="#8f7bff"/>
-      <stop offset="1" stop-color="#c38aff"/>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d4ff"/><stop offset="1" stop-color="#8b5cf6"/>
     </linearGradient>
-    <radialGradient id="glow">
-      <stop offset="0" stop-color="#6654cf" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#6654cf" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#8993c4" stroke-opacity=".075" stroke-width="1"/>
+    <linearGradient id="ac2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="gc"><stop offset="0" stop-color="#00d4ff" stop-opacity=".28"/><stop offset="1" stop-color="#00d4ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gv"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ge"><stop offset="0" stop-color="#10b981" stop-opacity=".18"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#4a5178" stroke-opacity=".06"/>
     </pattern>
-    <clipPath id="typing-one"><rect x="0" y="0" width="0" height="28"><animate attributeName="width" values="0;520;520;0" keyTimes="0;.28;.78;1" dur="9s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="typing-two"><rect x="0" y="0" width="0" height="28"><animate attributeName="width" values="0;520;520;0" keyTimes="0;.28;.78;1" dur="9s" begin="3s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="typing-three"><rect x="0" y="0" width="0" height="28"><animate attributeName="width" values="0;520;520;0" keyTimes="0;.28;.78;1" dur="9s" begin="6s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t1"><rect width="0" height="26"><animate attributeName="width" values="0;500;500;0" keyTimes="0;.22;.78;1" dur="10s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t2"><rect width="0" height="26"><animate attributeName="width" values="0;500;500;0" keyTimes="0;.22;.78;1" dur="10s" begin="3.33s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="t3"><rect width="0" height="26"><animate attributeName="width" values="0;500;500;0" keyTimes="0;.22;.78;1" dur="10s" begin="6.66s" repeatCount="indefinite"/></rect></clipPath>
+    <filter id="blur"><feGaussianBlur stdDeviation="2"/></filter>
   </defs>
-  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-  <ellipse cx="985" cy="170" rx="310" ry="250" fill="url(#glow)"/>
+
+  <!-- Background -->
+  <rect width="1200" height="400" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="400" rx="20" fill="url(#grid)"/>
+
+  <!-- Ambient glows -->
+  <ellipse cx="920" cy="200" rx="320" ry="260" fill="url(#gv)"/>
+  <ellipse cx="760" cy="300" rx="180" ry="140" fill="url(#gc)"/>
+  <ellipse cx="1100" cy="120" rx="140" ry="120" fill="url(#ge)"/>
+
+  <!-- Neural Network Connections — animated data flow -->
   <g fill="none" stroke-linecap="round">
-    <path d="M650 292C770 292 780 224 872 224S970 160 1107 160" stroke="#7463df" stroke-opacity=".52" stroke-width="1.5" stroke-dasharray="6 12">
-      <animate attributeName="stroke-dashoffset" values="0;-72" dur="5s" repeatCount="indefinite"/>
-    </path>
-    <path d="M688 322C798 322 818 278 904 278S1000 214 1150 214" stroke="#51d9ef" stroke-opacity=".38" stroke-width="1.4" stroke-dasharray="4 14">
-      <animate attributeName="stroke-dashoffset" values="0;-72" dur="6s" repeatCount="indefinite"/>
-    </path>
-    <path d="M742 112C842 112 884 82 950 82S1046 102 1158 102" stroke="#b48bff" stroke-opacity=".42" stroke-width="1.2" stroke-dasharray="3 11">
-      <animate attributeName="stroke-dashoffset" values="0;-56" dur="7s" repeatCount="indefinite"/>
-    </path>
+    <!-- Layer 1 → 2 -->
+    <line x1="710" y1="100" x2="850" y2="72" stroke="#00d4ff" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="100" x2="850" y2="148" stroke="#00d4ff" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.4s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="180" x2="850" y2="148" stroke="#22d3ee" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.8s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="180" x2="850" y2="216" stroke="#22d3ee" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.6s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="260" x2="850" y2="216" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.2s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="260" x2="850" y2="284" stroke="#6366f1" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.6s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="340" x2="850" y2="284" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.5s" repeatCount="indefinite"/></line>
+    <line x1="710" y1="340" x2="850" y2="352" stroke="#8b5cf6" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.1s" repeatCount="indefinite"/></line>
+    <!-- Layer 2 → 3 -->
+    <line x1="850" y1="72" x2="990" y2="104" stroke="#00d4ff" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.3s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="148" x2="990" y2="104" stroke="#22d3ee" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.9s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="148" x2="990" y2="184" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.7s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="216" x2="990" y2="184" stroke="#8b5cf6" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="216" x2="990" y2="264" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.4s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="284" x2="990" y2="264" stroke="#8b5cf6" stroke-opacity=".22" stroke-width="1.1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.7s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="284" x2="990" y2="336" stroke="#10b981" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.6s" repeatCount="indefinite"/></line>
+    <line x1="850" y1="352" x2="990" y2="336" stroke="#10b981" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.2s" repeatCount="indefinite"/></line>
+    <!-- Layer 3 → 4 -->
+    <line x1="990" y1="104" x2="1120" y2="148" stroke="#00d4ff" stroke-opacity=".28" stroke-width="1.3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.8s" repeatCount="indefinite"/></line>
+    <line x1="990" y1="184" x2="1120" y2="148" stroke="#6366f1" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.3s" repeatCount="indefinite"/></line>
+    <line x1="990" y1="184" x2="1120" y2="224" stroke="#8b5cf6" stroke-opacity=".28" stroke-width="1.3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3s" repeatCount="indefinite"/></line>
+    <line x1="990" y1="264" x2="1120" y2="224" stroke="#8b5cf6" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.5s" repeatCount="indefinite"/></line>
+    <line x1="990" y1="264" x2="1120" y2="300" stroke="#10b981" stroke-opacity=".28" stroke-width="1.3" stroke-dasharray="5 9"><animate attributeName="stroke-dashoffset" values="0;-56" dur="2.6s" repeatCount="indefinite"/></line>
+    <line x1="990" y1="336" x2="1120" y2="300" stroke="#10b981" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" values="0;-56" dur="3.4s" repeatCount="indefinite"/></line>
   </g>
-  <g fill="#8fefff">
-    <circle cx="872" cy="224" r="3"><animate attributeName="r" values="2;4;2" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="904" cy="278" r="2.6"><animate attributeName="opacity" values=".4;1;.4" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="950" cy="82" r="2.5"><animate attributeName="opacity" values=".35;1;.35" dur="3.1s" repeatCount="indefinite"/></circle>
+
+  <!-- Neural Network Nodes -->
+  <g>
+    <!-- Layer 1 — Input -->
+    <circle cx="710" cy="100" r="18" fill="url(#gc)" filter="url(#blur)"/>
+    <circle cx="710" cy="100" r="5" fill="#00d4ff"><animate attributeName="r" values="4;6;4" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="710" cy="180" r="18" fill="url(#gc)" filter="url(#blur)"/>
+    <circle cx="710" cy="180" r="5" fill="#22d3ee"><animate attributeName="r" values="4.5;6;4.5" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="710" cy="260" r="18" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="710" cy="260" r="5" fill="#6366f1"><animate attributeName="r" values="4;5.5;4" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="710" cy="340" r="18" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="710" cy="340" r="5" fill="#8b5cf6"><animate attributeName="r" values="4.5;6;4.5" dur="2.8s" repeatCount="indefinite"/></circle>
+    <!-- Layer 2 — Hidden -->
+    <circle cx="850" cy="72" r="20" fill="url(#gc)" filter="url(#blur)"/>
+    <circle cx="850" cy="72" r="5.5" fill="#00d4ff"><animate attributeName="opacity" values=".7;1;.7" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="148" r="20" fill="url(#gc)" filter="url(#blur)"/>
+    <circle cx="850" cy="148" r="6" fill="#22d3ee"><animate attributeName="r" values="5;7;5" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="216" r="22" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="850" cy="216" r="6.5" fill="#6366f1"><animate attributeName="r" values="5.5;7.5;5.5" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="284" r="20" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="850" cy="284" r="5.5" fill="#8b5cf6"><animate attributeName="opacity" values=".7;1;.7" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="352" r="18" fill="url(#ge)" filter="url(#blur)"/>
+    <circle cx="850" cy="352" r="5" fill="#10b981"><animate attributeName="r" values="4;6;4" dur="2.9s" repeatCount="indefinite"/></circle>
+    <!-- Layer 3 — Hidden -->
+    <circle cx="990" cy="104" r="20" fill="url(#gc)" filter="url(#blur)"/>
+    <circle cx="990" cy="104" r="5.5" fill="#00d4ff"><animate attributeName="r" values="4.5;6.5;4.5" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="990" cy="184" r="22" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="990" cy="184" r="7" fill="#8b5cf6"><animate attributeName="r" values="6;8;6" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="990" cy="264" r="20" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="990" cy="264" r="5.5" fill="#6366f1"><animate attributeName="opacity" values=".6;1;.6" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="990" cy="336" r="18" fill="url(#ge)" filter="url(#blur)"/>
+    <circle cx="990" cy="336" r="5" fill="#10b981"><animate attributeName="opacity" values=".7;1;.7" dur="2.8s" repeatCount="indefinite"/></circle>
+    <!-- Layer 4 — Output -->
+    <circle cx="1120" cy="148" r="22" fill="url(#gc)" filter="url(#blur)"/>
+    <circle cx="1120" cy="148" r="7" fill="#00d4ff"><animate attributeName="r" values="5.5;8;5.5" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="224" r="24" fill="url(#gv)" filter="url(#blur)"/>
+    <circle cx="1120" cy="224" r="8" fill="#8b5cf6"><animate attributeName="r" values="6;9;6" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="300" r="22" fill="url(#ge)" filter="url(#blur)"/>
+    <circle cx="1120" cy="300" r="7" fill="#10b981"><animate attributeName="r" values="5.5;8;5.5" dur="2.4s" repeatCount="indefinite"/></circle>
   </g>
-  <g fill="none" stroke="url(#accent)" stroke-opacity=".42">
-    <circle cx="1018" cy="184" r="120"/>
-    <circle cx="1018" cy="184" r="156" stroke-opacity=".18"/>
-  </g>
-  <circle cx="1138" cy="184" r="4" fill="#70e7ff">
-    <animateMotion dur="12s" repeatCount="indefinite" path="M-120 0 A120 120 0 1 1 120 0 A120 120 0 1 1 -120 0"/>
+
+  <!-- Orbiting particle around central output node -->
+  <circle r="3" fill="#c4b5fd">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M1120,224 m-30,0 a30,30 0 1,1 60,0 a30,30 0 1,1 -60,0"/>
+    <animate attributeName="opacity" values=".4;1;.4" dur="8s" repeatCount="indefinite"/>
   </circle>
-  <path d="M66 58h52" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="66" y="139" fill="#f3f5ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="54" font-weight="700" letter-spacing="-2">Safalta Saxena</text>
-  <text x="68" y="181" fill="#aeb6d4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="2">SOFTWARE ENGINEERING  ×  APPLIED AI</text>
-  <g fill="#8beaff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
-    <text x="68" y="247" clip-path="url(#typing-one)">Building useful AI systems, one layer at a time</text>
-    <text x="68" y="247" clip-path="url(#typing-two)">Designing reliable backends and agent workflows</text>
-    <text x="68" y="247" clip-path="url(#typing-three)">KIIT CSE · backend systems · applied AI</text>
+
+  <!-- Accent bar -->
+  <path d="M60 56h56" stroke="url(#ac)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Name -->
+  <text x="60" y="120" fill="#f0f3ff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="52" font-weight="700" letter-spacing="-1.5">Safalta Saxena</text>
+
+  <!-- Title -->
+  <text x="62" y="160" fill="#a5b0d0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="19" letter-spacing="2.5">AI ENGINEER  ×  BACKEND SYSTEMS</text>
+
+  <!-- Status indicators -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+    <circle cx="72" cy="197" r="4" fill="#10b981"><animate attributeName="opacity" values="1;.4;1" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="84" y="201" fill="#6ee7b7">AVAILABLE FOR INTERNSHIPS</text>
+    <circle cx="72" cy="221" r="4" fill="#00d4ff"><animate attributeName="opacity" values="1;.5;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="84" y="225" fill="#67e8f9">BUILDING AT SOCIVO (UK)</text>
   </g>
-  <rect x="68" y="266" width="8" height="20" rx="2" fill="#8beaff">
+
+  <!-- Typing text rotation -->
+  <g fill="#8beaff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">
+    <text x="62" y="275" clip-path="url(#t1)">Designing agentic AI with guardrails and memory</text>
+    <text x="62" y="275" clip-path="url(#t2)">Engineering reliable backends and data pipelines</text>
+    <text x="62" y="275" clip-path="url(#t3)">KIIT CSE · 9.55 CGPA · applied AI × systems</text>
+  </g>
+
+  <!-- Blinking cursor -->
+  <rect x="62" y="284" width="8" height="18" rx="2" fill="#8beaff">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
-  <text x="68" y="322" fill="#7f89ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">BHUBANESWAR, INDIA  ·  OPEN TO ENGINEERING INTERNSHIPS</text>
+
+  <!-- Bottom status bar -->
+  <text x="60" y="370" fill="#5a6382" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="2">BHUBANESWAR, INDIA  ·  KIIT UNIVERSITY  ·  B.TECH CSE 2024–2028</text>
 </svg>
