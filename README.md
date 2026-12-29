@@ -51,6 +51,7 @@ Voice-first Chrome extension for inspecting pages, navigating sites, and complet
 - Approval, pause, resume, cancellation, and clarification are first-class task states. User-scoped persistence uses Supabase Auth and PostgreSQL row-level security.
 - The repository documents offline backend, frontend/accessibility, and browser-regression suites. It also documents adapted open-source primitives in its third-party notices.
 
+
 ## Engineering toolkit
 
 | Area | Demonstrated in public work |
