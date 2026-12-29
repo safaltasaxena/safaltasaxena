@@ -1,22 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub public activity summary for safaltasaxena</title>
-  <desc id="desc">24 public repositories, 2 stars on original public repositories, and a count of original repositories by primary language. Updated 2026-12-28.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="stats-t stats-d">
+  <title id="stats-t">GitHub public activity for safaltasaxena</title>
+  <desc id="stats-d">24 public repos, 2 stars, top languages by repo count. Updated 2026-12-29.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f9ff"/><stop offset="1" stop-color="#edf1ff"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f7fc"/><stop offset="1" stop-color="#eeedf6"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c8cce0" stroke-opacity=".06"/></pattern>
     <style>
-      .label { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .value { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .metric { fill: #1c2540; font: 700 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-      .caption { fill: #66708a; font: 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1px; }
+      .label { font: 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .val { font: 13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .metric { fill: #1a1f36; font: 700 36px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+      .unit { fill: #7c829e; font: 700 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 1.5px; }
+      .caption { fill: #7c829e; font: 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing: 1px; }
     </style>
   </defs>
-  <rect width="900" height="286" rx="18" fill="url(#bg)" stroke="#d6dced"/>
-  <text x="32" y="36" fill="#66708a" class="caption">PUBLIC REPOSITORY SNAPSHOT</text>
-  <text x="32" y="83" class="metric">24</text>
-  <text x="32" y="103" fill="#66708a" class="caption">PUBLIC REPOS</text>
-  <text x="182" y="83" class="metric">2</text>
-  <text x="182" y="103" fill="#66708a" class="caption">STARS · ORIGINAL REPOS</text>
-  <text x="333" y="83" fill="#66708a" class="caption">PRIMARY LANGUAGE · ORIGINAL PUBLIC REPOS (REPO COUNT)</text>
-  <text x="333" y="130" fill="#46516d" class="label">Python</text><rect x="455" y="116" width="300" height="16" rx="8" fill="#087eaa"/><text x="773" y="130" fill="#1c2540" class="value">16</text><text x="333" y="159" fill="#46516d" class="label">Jupyter Notebook</text><rect x="455" y="145" width="94" height="16" rx="8" fill="#6446d8"/><text x="773" y="159" fill="#1c2540" class="value">5</text><text x="333" y="188" fill="#46516d" class="label">JavaScript</text><rect x="455" y="174" width="19" height="16" rx="8" fill="#8c48c6"/><text x="773" y="188" fill="#1c2540" class="value">1</text><text x="333" y="217" fill="#46516d" class="label">C++</text><rect x="455" y="203" width="19" height="16" rx="8" fill="#26896d"/><text x="773" y="217" fill="#1c2540" class="value">1</text>
-  <text x="32" y="265" fill="#66708a" class="caption">SOURCE: GITHUB PUBLIC REST API · UPDATED 2026-12-28</text>
+  <rect width="900" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="300" rx="16" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="32" y="30" class="caption">PUBLIC REPOSITORY SNAPSHOT</text>
+
+  <!-- Metric cards -->
+  <rect x="24" y="50" width="160" height="68" rx="10" fill="#ffffff" stroke="#0891b2" stroke-opacity=".3"/>
+  <text x="104" y="86" class="metric" text-anchor="middle">24</text>
+  <text x="104" y="108" class="unit" text-anchor="middle">PUBLIC REPOS</text>
+
+  <rect x="200" y="50" width="160" height="68" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-opacity=".3"/>
+  <text x="280" y="86" class="metric" text-anchor="middle">2</text>
+  <text x="280" y="108" class="unit" text-anchor="middle">STARS</text>
+
+  <!-- Language section -->
+  <text x="380" y="108" class="caption">PRIMARY LANGUAGE (REPO COUNT)</text>
+  <text x="380" y="143" fill="#4a5578" class="label">Python</text><rect x="500" y="130" width="240" height="16" rx="8" fill="#0891b2"/><text x="755" y="143" fill="#1a1f36" class="val">16</text><text x="380" y="171" fill="#4a5578" class="label">Jupyter Notebook</text><rect x="500" y="158" width="75" height="16" rx="8" fill="#7c3aed"/><text x="755" y="171" fill="#1a1f36" class="val">5</text><text x="380" y="199" fill="#4a5578" class="label">JavaScript</text><rect x="500" y="186" width="15" height="16" rx="8" fill="#059669"/><text x="755" y="199" fill="#1a1f36" class="val">1</text><text x="380" y="227" fill="#4a5578" class="label">C++</text><rect x="500" y="214" width="15" height="16" rx="8" fill="#d97706"/><text x="755" y="227" fill="#1a1f36" class="val">1</text>
+
+  <text x="32" y="285" class="caption">SOURCE: GITHUB PUBLIC REST API · UPDATED 2026-12-29</text>
 </svg>
